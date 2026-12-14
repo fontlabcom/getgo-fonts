@@ -1,4 +1,3 @@
-
 ## GG Vize
 
 GG Vize is a Renaissance humanist sanserif font.
@@ -16,4 +15,3 @@ The person who associated a work with this deed has dedicated the work to the pu
 ### Using this font
 
 You may create your own fonts based on this font, and you may incorporate portions of this font into your own font. You may publish your own font under any license, including a commercial license, without any limitations.
-

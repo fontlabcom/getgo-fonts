@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Tai Viet script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Tai Viet
-- Latin
+  - Tai Viet
+  - Latin
 sample_text: ꪕꪮꪃꪺꪄꪪ ꪅꪻꪍꪢꪠꪩ ꪔꪆꪶꪭꪯꪋ ꪇꪽꫛꪟꪛꫝ ꪒꪘꪚꪉꪌꪊ
 download_large: false

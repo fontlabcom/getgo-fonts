@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Sundanese script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Sundanese
+  - Sundanese
 sample_text: ᮙᮍᮮᮜᮠᮗ ᮅᮞᮚᮒᮑᮯ ᮌᮻᮘᮛᮃᮽ ᮇᮟᮎᮕᮏᮊ ᮓᮺᮝᮄᮆᮋ
 download_large: false

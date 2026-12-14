@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Canadian Aboriginal syllabics
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Canadian Aboriginal
-- Latin
+  - Canadian Aboriginal
+  - Latin
 sample_text: ᓿᒩᗰᒺᓙᘈ ᐳᗛᙸᔣᗊᐴ ᐨᕸᕂᒮᘂᔴ ᗝᒝᗿᘗᐧᖵ ᖀᖴᗄᐸᒌᑾ
 download_large: false

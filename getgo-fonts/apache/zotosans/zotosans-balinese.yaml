@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Balinese script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Balinese
+  - Balinese
 sample_text: ᬰᬋᬘᬎᬓᬮ ᭊᬉᬥᬫᬌᬯ ᬪᬠᬲᭋᭅᬡ ᬑᬊᬭᬒᬨᬅ ᬧᬇᬗᬍᬩᭆ
 download_large: false

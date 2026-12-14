@@ -6,10 +6,10 @@ copyright: |-
 license: Apache
 description: Unicase sanserif design with pixel-perfect manual TrueType Hinting (TTH)
 categories:
-- Sans
-- Hinting
+  - Sans
+  - Hinting
 scripts:
-- Latin
-- Greek
+  - Latin
+  - Greek
 sample_text: REVOLT Revolt revolt ĦBŦĒC bĉţėŷľ
 download_large: false

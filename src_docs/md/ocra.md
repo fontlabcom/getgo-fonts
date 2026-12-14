@@ -12,16 +12,13 @@ title: "GG Ocra"
 <p spellcheck="false">KYXIZW PKOJG bpxhzb ｳｴｵｶｷ vlegms</p>
 </div>
 
-[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/cc0/ocra/ocra.vfj){: .md-button .md-button--primary target="_blank" }
+[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/cc0/ocra/ocra.vfj){: .md-button .md-button--primary target="\_blank" }
 
-license: CC-0 \| Simple OCR-A (Latin) and OCR-BK (Japanese) font \| glyphs: 177 \| scripts: Latin, Katakana
+license: CC-0 | Simple OCR-A (Latin) and OCR-BK (Japanese) font | glyphs: 177 | scripts: Latin, Katakana
 
----
-
+______________________________________________________________________
 
 [![GG Ocra](illustrations/ocra.png)](illustrations/ocra.png){: .fancybox data-caption='GG Ocra' data-fancybox='getgo'}
-
-
 
 ## GG Ocra
 
@@ -41,13 +38,10 @@ The person who associated a work with this deed has dedicated the work to the pu
 
 You may create your own fonts based on this font, and you may incorporate portions of this font into your own font. You may publish your own font under any license, including a commercial license, without any limitations.
 
-
-
----
+______________________________________________________________________
 
 ## Character map
 
 <div style="font-family: 'GG Ocra'; font-size: 2em;">
 ! " $ % & ' ( ) * + , - . / : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ~ £ ¥ ¦ ´ · ¸ ¿ Ä Å Æ Ñ Ø ö ü ｡ ｢ ｣ ､ ･ ｦ ｧ ｨ ｩ ｪ ｫ ｬ ｭ ｮ ｯ ｰ ｱ ｲ ｳ ｴ ｵ ｶ ｷ ｸ ｹ ｺ ｻ ｼ ｽ ｾ ｿ ﾀ ﾁ ﾂ ﾃ ﾄ ﾅ ﾆ ﾇ ﾈ ﾉ ﾊ ﾋ ﾌ ﾍ ﾎ ﾏ ﾐ ﾑ ﾒ ﾓ ﾔ ﾕ ﾖ ﾗ ﾘ ﾙ ﾚ ﾛ ﾜ ﾝ ﾞ ﾟ
 </div>
-

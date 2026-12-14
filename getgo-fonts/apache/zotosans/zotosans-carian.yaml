@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Carian script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Carian
+  - Carian
 sample_text: 𐊨𐋁𐊭𐊦𐊳𐊤 𐊱𐋋𐋅𐋎𐋂𐊿 𐋏𐊾𐊢𐊵𐋆𐊠 𐋇𐊡𐊽𐋃𐊣𐊹 𐊬𐊸𐊫𐊷𐊩𐊻
 download_large: false

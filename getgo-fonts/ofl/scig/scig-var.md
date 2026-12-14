@@ -1,4 +1,3 @@
-
 ## GG Scig OFL
 
 GG Scig OFL is a variable “rectangular” (modular) sanserif design for the Latin and Greek scripts with weight, width, slant and contrast axes.

@@ -1,4 +1,3 @@
-
 # GG Rafi OFL
 
 GG Rafi OFL is a legible sanserif design suitable for user interfaces and signage in the Latin, Cyrillic and Greek scripts. It is variable in weight.

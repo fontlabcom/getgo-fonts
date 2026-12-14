@@ -4,10 +4,10 @@ copyright: No Rights Reserved.
 license: CC-0
 description: Neo-grotesque sanserif font family with a weight axis, italic version
 categories:
-- Variable
-- Sans
-- Italic
+  - Variable
+  - Sans
+  - Italic
 scripts:
-- Latin
+  - Latin
 sample_text: COSMOS ŊŲĦŊŤĮ natural yșœśôá vûūâŧô
 download_large: false

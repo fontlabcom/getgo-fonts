@@ -1,4 +1,3 @@
-
 ## GG Ocra
 
 GG Ocra is a simple OCR font. ANSI characters are follow the OCR-A standard (ANSI X3.17-1977), and JIS characters follow the OCR-BK standard (JIS X 9003-1980).
@@ -16,4 +15,3 @@ The person who associated a work with this deed has dedicated the work to the pu
 ### Using this font
 
 You may create your own fonts based on this font, and you may incorporate portions of this font into your own font. You may publish your own font under any license, including a commercial license, without any limitations.
-

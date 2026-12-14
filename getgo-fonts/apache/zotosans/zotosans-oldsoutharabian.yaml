@@ -4,9 +4,9 @@ copyright: Copyright 2011 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Old South Arabian script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Old South Arabian
+  - Old South Arabian
 sample_text: 𐩧𐩣𐩳𐩡𐩺𐩻 𐩷𐩰𐩫𐩸𐩶𐩮 𐩴𐩱𐩥𐩢𐩭𐩵 𐩪𐩬𐩨𐩩𐩼𐩦 𐩹𐩯𐩠𐩲𐩤
 download_large: false

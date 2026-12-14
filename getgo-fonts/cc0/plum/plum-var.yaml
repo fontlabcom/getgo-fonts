@@ -4,9 +4,9 @@ copyright: ""
 license: CC-0
 description: Humanist sanserif font family with a weight axis
 categories:
-- Variable
-- Sans
+  - Variable
+  - Sans
 scripts:
-- Latin
+  - Latin
 sample_text: CLARITY CĞBJÌĂ flight ẅoîẁĳœ effvgý
 download_large: false

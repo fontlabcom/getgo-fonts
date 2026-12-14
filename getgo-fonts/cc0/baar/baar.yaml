@@ -4,8 +4,8 @@ copyright: Copyright Echo Heo 2021
 license: CC-0
 description: Modular narrow display font
 categories:
-- Display
+  - Display
 scripts:
-- Latin
+  - Latin
 sample_text: DECODE MYSTERY observe greatest rubrum
 download_large: false

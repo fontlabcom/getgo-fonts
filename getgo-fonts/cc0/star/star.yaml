@@ -6,9 +6,9 @@ copyright: |-
 license: CC-0
 description: Narrow retro sci-fi display font
 categories:
-- Display
+  - Display
 scripts:
-- Cyrillic
-- Latin
+  - Cyrillic
+  - Latin
 sample_text: QUEST СЪРГУЮ imagine зфоляч ицщиач
 download_large: false

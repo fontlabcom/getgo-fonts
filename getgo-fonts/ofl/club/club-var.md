@@ -1,4 +1,3 @@
-
 ## GG Club OFL
 
 GG Club OFL is a mega variable design with 12 axes in “college” block style. It uses only straight lines and slab serifs. The variable axes let you control different design aspects: weight, contrast, width and serif style.

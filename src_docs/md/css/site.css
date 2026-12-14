@@ -1,4 +1,17 @@
 /* this_file: src_docs/md/css/site.css */
-.md-typeset img { max-width: 100%; height: auto; }
-.md-typeset .texteditor { font-size: clamp(1.9444rem, 4vw, 4.1667rem); padding: 1.3889rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .3472rem; overflow-wrap: anywhere; }
-.fltheme-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,22.2222rem),1fr)); gap: 1.3889rem; }
+.md-typeset img {
+	max-width: 100%;
+	height: auto;
+}
+.md-typeset .texteditor {
+	font-size: clamp(1.9444rem, 4vw, 4.1667rem);
+	padding: 1.3889rem;
+	border: 1px solid var(--md-default-fg-color--lightest);
+	border-radius: 0.3472rem;
+	overflow-wrap: anywhere;
+}
+.fltheme-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 22.2222rem), 1fr));
+	gap: 1.3889rem;
+}

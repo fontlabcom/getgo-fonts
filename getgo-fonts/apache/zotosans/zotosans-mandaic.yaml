@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Mandaic script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Mandaic
+  - Mandaic
 sample_text: ࡗࡆࡌࡒࡁࡇ ࡊࡉࡋࡎࡖࡈ ࡏࡔࡍࡂࡄࡑ ࡓࡀࡅࡐࡃࡘ ࡕ
 download_large: false

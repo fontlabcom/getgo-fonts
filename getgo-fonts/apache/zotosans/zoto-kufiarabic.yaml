@@ -4,9 +4,9 @@ copyright: Copyright 2010 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference font for the Arabic script in the Kufi style
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Arabic
+  - Arabic
 sample_text: ﻹݬݣڙﺯﭘ ﹾﺂښێﹲۯ ۮڦﭖﺤﮌظ ڰګﺊذﮭڢ ۉﺠحﭧﭭﭽ
 download_large: false

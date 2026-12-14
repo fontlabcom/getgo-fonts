@@ -10,7 +10,6 @@ The fonts are licensed under CC-0 (public domain), Apache or OFL, and are availa
 
 ### Visit the [project website](https://fontlabcom.github.io/getgo-fonts/).
 
-
 ## Build the website
 
 Run `./build.sh --strict` with uv installed. ProperDocs uses `src_docs/mkdocs.yml`
@@ -52,7 +51,9 @@ The migration preserves public page paths and downloadable assets. The
 hashes and browser verification.
 
 <!-- shared-theme-integration:start -->
+
 ## Shared FontLab theme integration
 
 For chrome settings, specimen styles and build checks, see [THEME.md](THEME.md).
+
 <!-- shared-theme-integration:end -->

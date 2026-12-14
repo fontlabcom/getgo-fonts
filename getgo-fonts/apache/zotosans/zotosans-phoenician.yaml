@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Phoenician script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Phoenician
+  - Phoenician
 sample_text: 𐤏𐤋𐤕𐤑𐤐𐤆 𐤉𐤔𐤍𐤅𐤒𐤄 𐤂𐤇𐤃𐤓𐤀𐤈 𐤁𐤊𐤎𐤌
 download_large: false

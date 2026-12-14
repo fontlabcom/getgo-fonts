@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Tai Le script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Tai Le
+  - Tai Le
 sample_text: ᥑᥪᥗᥢᥤᥡ ᥘᥥᥱᥩᥝᥔ ᥜᥣᥟᥬᥲᥙ ᥒᥴᥠᥖᥭᥕ ᥞᥳᥫᥨᥧᥚ
 download_large: false

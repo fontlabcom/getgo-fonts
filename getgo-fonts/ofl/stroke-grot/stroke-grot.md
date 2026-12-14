@@ -4,7 +4,6 @@ GG Stroke Grot OFL is a single-stroke grotesque sanserif design. You can apply P
 
 It contains a basic Latin glyph set.
 
-
 ### License
 
 Based on [Work Sans](https://github.com/weiweihuanghuang/Work-Sans) by Wei Huang.

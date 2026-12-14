@@ -7,9 +7,9 @@ copyright: |-
 license: CC-0
 description: Simple OCR-A (Latin) and OCR-BK (Japanese) font
 categories:
-- Monospace
+  - Monospace
 scripts:
-- Latin
-- Katakana
+  - Latin
+  - Katakana
 sample_text: KYXIZW PKOJG bpxhzb ｳｴｵｶｷ vlegms
 download_large: false

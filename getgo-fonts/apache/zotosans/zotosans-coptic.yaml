@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Coptic script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Coptic
-- Latin
+  - Coptic
+  - Latin
 sample_text: ⲰⲮⲄⳜⲜⳄ ⲦⲤⲢϮⲶⳠ ⲽⲫⲭⳗⲿⳳ ⲃⳇⲃⲏⳃⳗ ϫⳁⲅⲽⲉⲩ
 download_large: false

@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Rejang script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Rejang
+  - Rejang
 sample_text: ꤶꥀꤱꤺꤻꤵ ꤳꥂꥁꤴꥃꤸ ꤼꥄꥅꤾꤹꤿ ꤽꤲꤰꥆꤷ
 download_large: false

@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Gurmukhi script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Gurmukhi
+  - Gurmukhi
 sample_text: ਔਅਗ਼ਘਇਪ ਣੴਆਙਜਥ ਯਡਫ਼ਖ਼ਹਦ ਨਲ਼ਈਞਲਛ ਬਏਕੲਗਭ
 download_large: false

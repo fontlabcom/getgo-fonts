@@ -4,8 +4,8 @@ copyright: No Rights Reserved.
 license: CC-0
 description: Renaissance humanist sanserif font
 categories:
-- Serif
+  - Serif
 scripts:
-- Latin
+  - Latin
 sample_text: CAPITAL QUEST fashion cuisine elegant
 download_large: false

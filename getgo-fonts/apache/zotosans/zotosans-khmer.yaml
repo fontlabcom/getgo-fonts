@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Khmer script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Khmer
+  - Khmer
 sample_text: យខឍឡឣឳ ឱផងទណឥ ឃពកឨឰគ ឮៗជសឲឫ ឌលថឋឧឝ
 download_large: false

@@ -6,9 +6,9 @@ copyright: |-
 license: Apache
 description: Signpainter-style flat brush script font
 categories:
-- Script
+  - Script
 scripts:
-- Latin
-- Greek
+  - Latin
+  - Greek
 sample_text: FRESH DIRECT espresso first ļbĩẅńà
 download_large: false

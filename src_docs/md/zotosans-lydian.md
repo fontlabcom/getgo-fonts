@@ -12,12 +12,11 @@ title: "Zoto Sans Lydian"
 <p spellcheck="false">𐤡𐤠𐤶𐤰𐤫𐤥 𐤣𐤮𐤸𐤬𐤲𐤯 𐤤𐤦𐤪𐤢𐤷𐤴 𐤩𐤧𐤨𐤹𐤱𐤭 𐤵𐤳</p>
 </div>
 
-[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/apache/zotosans/zotosans-lydian.vfj){: .md-button .md-button--primary target="_blank" }
+[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/apache/zotosans/zotosans-lydian.vfj){: .md-button .md-button--primary target="\_blank" }
 
-license: Apache \| Reference sans font for the Lydian script \| glyphs: 31 \| scripts: Lydian
+license: Apache | Reference sans font for the Lydian script | glyphs: 31 | scripts: Lydian
 
----
-
+______________________________________________________________________
 
 ## Zoto Sans Lydian
 
@@ -25,14 +24,11 @@ Zoto Sans Lydian is a design for the Lydian script.
 
 It contains 31 glyphs, and supports 32 characters from the Unicode blocks: Lydian.
 
-
 ### Supported writing systems
-
 
 #### Lydian
 
 Lydian is a historical European alphabet, written right-to-left. Was used 700–200 BCE in today’s Turkish Manisa and İzmir for the Lydian language. Visually similar to archaic Greek. Read more on [ScriptSource](https://scriptsource.org/scr/Lydi), [Wikipedia](https://en.wikipedia.org/wiki/ISO_15924:Lydi), [Unicode](https://www.unicode.org/versions/Unicode13.0.0/ch08.pdf#G26511), [Wiktionary](https://en.wiktionary.org/wiki/Category:Lydian_script).
-
 
 ### License
 
@@ -45,12 +41,10 @@ You may create your own fonts based on this font, and you may incorporate portio
 - in _Font Info › Legal › Copyright_, include `Portions Copyright 2011-2015 Google Inc.`
 - in _Font Info › Legal › License_, include `Portions licensed under the Apache License v2.0.`
 
-
----
+______________________________________________________________________
 
 ## Character map
 
 <div style="font-family: 'Zoto Sans Lydian'; font-size: 2em;">
 𐤠 𐤡 𐤢 𐤣 𐤤 𐤥 𐤦 𐤧 𐤨 𐤩 𐤪 𐤫 𐤬 𐤭 𐤮 𐤯 𐤰 𐤱 𐤲 𐤳 𐤴 𐤵 𐤶 𐤷 𐤸 𐤹 𐤿
 </div>
-

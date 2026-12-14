@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Gothic script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Gothic
+  - Gothic
 sample_text: 𐍉𐍆𐌱𐌿𐍀𐌾 𐌹𐌶𐍃𐌼𐍈𐍇 𐍂𐌷𐌳𐍄𐌰𐌲 𐌺𐌸𐍅𐌵𐌽𐌻 𐌴
 download_large: false

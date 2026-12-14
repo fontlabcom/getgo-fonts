@@ -1,18 +1,14 @@
-
 ## Zoto Sans Brahmi
 
 Zoto Sans Brahmi is a design for the Brahmi script.
 
 It contains 182 glyphs and 4 OpenType features, and supports 113 characters from the Unicode blocks: Brahmi.
 
-
 ### Supported writing systems
-
 
 #### Brahmi
 
 Brahmi is a historical Indic abugida, written left-to-right. Used in 3rd century BCE–5th century CE in South Asia for Prakrit, Sanskrit, Saka, Tamil, Kannada, Tocharian. Evolved into the many Brahmic scripts used today in South and Southeast Asia. Needs software support for complex text layout (shaping). Read more on [ScriptSource](https://scriptsource.org/scr/Brah), [Wikipedia](https://en.wikipedia.org/wiki/ISO_15924:Brah), [Unicode](https://www.unicode.org/versions/Unicode13.0.0/ch14.pdf#G39063), [Wiktionary](https://en.wiktionary.org/wiki/Category:Brahmi_script).
-
 
 ### License
 

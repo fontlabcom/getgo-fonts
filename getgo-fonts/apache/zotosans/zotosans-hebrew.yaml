@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Hebrew script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Hebrew
+  - Hebrew
 sample_text: ןפרטּזּשׂ לּאָקמּיּשּׂ זףתעהּךּ אﬠךהװתּ כּײַﭏﬦוּבֿ
 download_large: false

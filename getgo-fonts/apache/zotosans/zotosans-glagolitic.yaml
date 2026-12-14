@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Glagolitic script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Glagolitic
+  - Glagolitic
 sample_text: ⰋⰤⰗⰁⰇⰏ ⰆⰥⰃⰒⰛⰍ ⰵⱍⰴⱑⰰⱎ ⱐⱏⱀⱗⱚⱑ ⰺⰽⱆⱊⱇⱌ
 download_large: false

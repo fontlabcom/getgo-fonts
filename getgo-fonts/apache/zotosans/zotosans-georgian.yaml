@@ -4,10 +4,10 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Georgian script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Georgian
-- Armenian
+  - Georgian
+  - Armenian
 sample_text: ႣჀႽჂ ႭႸႺႱ ⴇზⴂⴄჺⴊ ⴊფაⴥⴡⴌ ⴤჟღⴄსⴇ
 download_large: false

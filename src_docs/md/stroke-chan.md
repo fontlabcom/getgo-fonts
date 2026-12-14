@@ -12,15 +12,13 @@ title: "GG Stroke Chan OFL Italic"
 <p spellcheck="false">TLVUBG YKMMIP txnckj qixarh zpyegj</p>
 </div>
 
-[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/ofl/stroke-chan/stroke-chan.vfj){: .md-button .md-button--primary target="_blank" }
+[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/ofl/stroke-chan/stroke-chan.vfj){: .md-button .md-button--primary target="\_blank" }
 
-license: OFL \| Single-stroke italic design in chancery style, for use with Power Brush or Stroke \| glyphs: 106 \| scripts: Latin
+license: OFL | Single-stroke italic design in chancery style, for use with Power Brush or Stroke | glyphs: 106 | scripts: Latin
 
----
-
+______________________________________________________________________
 
 [![GG Stroke Chan OFL Italic](illustrations/stroke-chan.png)](illustrations/stroke-chan.png){: .fancybox data-caption='GG Stroke Chan OFL Italic' data-fancybox='getgo'}
-
 
 ## GG Stroke Chan OFL Italic
 
@@ -42,12 +40,10 @@ You may create your own fonts based on this font, and you may incorporate portio
 - in _Font Info › Legal › License_, put `Licensed under the SIL Open Font License, Version 1.1.`
 - see [the license](https://scripts.sil.org/OFL) for more details
 
-
----
+______________________________________________________________________
 
 ## Character map
 
 <div style="font-family: 'GG Stroke Chan OFL Italic'; font-size: 2em;">
 ! " $ % & ' ( ) * + , - . / : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ~   ¡ ¢ £ ¤ ¥ ¦ §
 </div>
-

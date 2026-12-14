@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Tifinagh script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Tifinagh
+  - Tifinagh
 sample_text: ⴲⵢⵑⴿⴺⵉ ⵆⵅⵤⵕⴸⵞ ⴼⴵⴻⵍⵃⵄ ⵈⵐⴳⵛⵌⵖ ⵣⴴⵧⵓⵏⴹ
 download_large: false

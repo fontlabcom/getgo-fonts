@@ -4,13 +4,13 @@ copyright: Firava derives from Fira Sans, copyright © 2012-2015, The Mozilla Fo
 license: OFL
 description: Legible sanserif for UIs and signage with a weight axis, italic version
 categories:
-- Variable
-- Sans
-- Italic
-- Multilingual
+  - Variable
+  - Sans
+  - Italic
+  - Multilingual
 scripts:
-- Latin
-- Greek
-- Cyrillic
+  - Latin
+  - Greek
+  - Cyrillic
 sample_text: LIBRE ŽĿŮŸ interface đkūăbņ
 download_large: false

@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Ethiopic script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Ethiopic
+  - Ethiopic
 sample_text: ⷞⶌኻዝጼዬ ዑቿⷀጴሠሂ ᎍቊዃቾዔሃ ፑጆⷙቶⶉⶳ ጜየቀꬥጽቱ
 download_large: false

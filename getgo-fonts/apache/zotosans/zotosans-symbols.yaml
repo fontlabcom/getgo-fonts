@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference symbol font
 categories:
-- Reference
-- Symbol
+  - Reference
+  - Symbol
 scripts:
-- Braille
-- Greek
+  - Braille
+  - Greek
 sample_text: ⛈꜐➊𝐛ℐ𝛶 ⎶𝜷➇⠭𝈷⩛ 🁁𝒱⍹𝞝𝛍⓾ ⎠ℼ🂧⤖⦖⏕ ⍃𝛕⪃𝑬𝜀⥆
 download_large: false

@@ -4,10 +4,10 @@ copyright: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/
 license: OFL
 description: Single-stroke italic design in chancery style, for use with Power Brush or Stroke
 categories:
-- Sans
-- Italic
-- Single-stroke
+  - Sans
+  - Italic
+  - Single-stroke
 scripts:
-- Latin
+  - Latin
 sample_text: TLVUBG YKMMIP txnckj qixarh zpyegj
 download_large: false

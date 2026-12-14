@@ -14,7 +14,6 @@ this_file: CHANGELOG.md
 
 Build script fixes: specimen SVG normalization for current vharfbuzz, cache fingerprint with --force, deterministic ZIP member modes, description-only edits skip re-rendering, corrupt caches fall back to cold builds, no private paths in docs. Verified in `bb4443f` with 19 catalogue tests and cold and warm builds of the 99-font tree.
 
-
 Incremental catalogue builds.
 
 - Updated the catalogue generator for ProperDocs headers, illustration paths
@@ -50,7 +49,6 @@ All 99 VFJs were exported natively in FontLab 9.0.9780 (static TTF and OTF, plus
 - scig-var, rafi-var, rafi-italic-var: mark/mkmk restored in the shipped variable TTFs (FontLab-generated, variable anchors). Fewer glyphs take marks than in the 2021 binaries: composites without anchors of their own (rafi), and in the variable fonts composites in general (scig, FontLab defect fontlab/fl#8511); see WORK.md.
 - club-var: removed a stray second tail element ("Q1", left of the bowl) from Q in the BlackItalicModern, ItalicModern, ItalicOptical and BlackItalic masters; every other master uses only the tail component.
 - club-var: Lcaron rebuilt as Ľ in all masters, L_l completed, Ldot/franc flattened, SELE widened to -20..10 (italic masters enabled), XOPQ kept on the 2021 user scale 100-900; all formats export. cosm: Heavy axis point and named instances at 100-900. rafi: width axis removed, italic weight scale matches upright, licence names restored.
-
 
 ## 2026-09-23
 

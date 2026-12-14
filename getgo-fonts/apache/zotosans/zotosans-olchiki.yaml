@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Ol Chiki script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Ol Chiki
+  - Ol Chiki
 sample_text: ᱦᱫᱳᱰᱽᱜ ᱮᱧᱢᱝᱛᱶ ᱡᱯᱞᱹᱴᱣ ᱥᱱᱵᱷᱠᱭ ᱸᱬᱺᱲᱤᱪ
 download_large: false

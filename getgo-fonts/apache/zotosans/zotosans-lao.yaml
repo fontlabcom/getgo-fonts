@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Lao script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Lao
+  - Lao
 sample_text: ບໃຜລາອ ຫຽຟະຂຄ ຍຣມຳສຈ ໟໆເປຕໝ ພຢງທໜກ
 download_large: false

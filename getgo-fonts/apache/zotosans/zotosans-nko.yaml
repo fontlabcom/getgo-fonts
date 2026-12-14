@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Nko script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Nko
-- Arabic
+  - Nko
+  - Arabic
 sample_text: ߓߪߣߍߑߞ ߕߛߧߘߖߤ ߟߏߵߨߒߠ ߢߎߥߡߴߝ ߔߩߌߙߊߦ
 download_large: false

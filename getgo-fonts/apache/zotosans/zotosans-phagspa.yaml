@@ -4,10 +4,10 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Phags-pa script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Phags Pa
-- Mongolian
+  - Phags Pa
+  - Mongolian
 sample_text: ꡜꡤꡩꡕꡏꡂ ꡐꡗꡡꡯꡭꡓ ꡖꡘꡑꡉꡧꡟ ꡇꡁꡰꡄꡲꡥ ꡀꡆꡌꡙꡪꡠ
 download_large: false

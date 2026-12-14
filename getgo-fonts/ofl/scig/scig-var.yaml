@@ -4,12 +4,12 @@ copyright: Copyright 2019, 2020 Font Detective LLC. https://github.com/tphinney/
 license: OFL
 description: Rectangular sanserif design with weight, width, slant and contrast axes
 categories:
-- Variable
-- Sans
-- Multilingual
-- Italic
+  - Variable
+  - Sans
+  - Multilingual
+  - Italic
 scripts:
-- Latin
-- Cyrillic
+  - Latin
+  - Cyrillic
 sample_text: HELLO ĠRŦȂǺẄ square ǫpøåĝð ąậaģbw
 download_large: true

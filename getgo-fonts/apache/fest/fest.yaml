@@ -6,9 +6,9 @@ copyright: |-
 license: Apache
 description: Festive slab serif font inspired by 1950s hand lettering
 categories:
-- Slab
-- Lettering
+  - Slab
+  - Lettering
 scripts:
-- Latin
+  - Latin
 sample_text: FESTIVE Hippy orange astound łeľũŧó
 download_large: false

@@ -4,10 +4,10 @@ copyright: Copyright 2014 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Thaana script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Thaana
-- Arabic
+  - Thaana
+  - Arabic
 sample_text: ޘޢޚޝމޕ ލޱފވޔޖ ޣސބށޙޥ ޠޅޓޏޗޤ ކތހޛޡރ
 download_large: false

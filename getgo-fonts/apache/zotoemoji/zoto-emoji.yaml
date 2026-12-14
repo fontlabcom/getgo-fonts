@@ -4,9 +4,9 @@ copyright: Digitized data copyright © 2011, Google Corporation.
 license: Apache
 description: Reference font for Emoji symbols
 categories:
-- Reference
-- Emoji
-- Symbol
+  - Reference
+  - Emoji
+  - Symbol
 scripts: []
-sample_text: 🎡💄🀄🈴😱🐞 🇰🈚👺🍉2🍃 🔨🐣👠🌟🎯✈ 🍪😁 🎈🍸🌼 🍷📧🐔󾓩🏄👶
+sample_text: "🎡💄🀄🈴😱🐞 🇰🈚👺🍉2🍃 🔨🐣👠🌟🎯✈ 🍪😁 🎈🍸🌼 🍷📧🐔\U000FE4E9🏄👶"
 download_large: false

@@ -1,4 +1,3 @@
-
 ## GG Boto
 
 GG Boto is a grotesque sanserif design with the width, weight and italic axis.

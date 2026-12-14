@@ -12,12 +12,11 @@ title: "Zoto Sans Inscriptional Parthian"
 <p spellcheck="false">𐭊𐭕𐭈𐭃𐭔𐭍 𐭏𐭋𐭆𐭁𐭐𐭂 𐭀𐭄𐭒𐭌𐭎𐭅 𐭓𐭇𐭉𐭑</p>
 </div>
 
-[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/apache/zotosans/zotosans-inscriptionalparthian.vfj){: .md-button .md-button--primary target="_blank" }
+[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/apache/zotosans/zotosans-inscriptionalparthian.vfj){: .md-button .md-button--primary target="\_blank" }
 
-license: Apache \| Reference sans font for the Inscriptional Parthian script \| glyphs: 45 \| scripts: Inscriptional Parthian
+license: Apache | Reference sans font for the Inscriptional Parthian script | glyphs: 45 | scripts: Inscriptional Parthian
 
----
-
+______________________________________________________________________
 
 ## Zoto Sans Inscriptional Parthian
 
@@ -25,14 +24,11 @@ Zoto Sans Inscriptional Parthian is a design for the Inscriptional Parthian scri
 
 It contains 45 glyphs and 2 OpenType features, and supports 35 characters from the Unicode blocks: Inscriptional Parthian.
 
-
 ### Supported writing systems
-
 
 #### Inscriptional Parthian
 
 Inscriptional Parthian is a historical Middle Eastern abjad, written right-to-left. Was used around 250 BC in today’s north-eastern Iran for the Parthian language, and, along with Inscriptional Pahlavi and Psalter Pahlavi, for other Iranian and Indo-European languages. Needs software support for complex text layout (shaping). Read more on [ScriptSource](https://scriptsource.org/scr/Prti), [Wikipedia](https://en.wikipedia.org/wiki/ISO_15924:Prti), [Unicode](https://www.unicode.org/versions/Unicode13.0.0/ch10.pdf#G32800), [Wiktionary](https://en.wiktionary.org/wiki/Category:Inscriptional_Parthian_script).
-
 
 ### License
 
@@ -45,12 +41,10 @@ You may create your own fonts based on this font, and you may incorporate portio
 - in _Font Info › Legal › Copyright_, include `Portions Copyright 2011-2015 Google Inc.`
 - in _Font Info › Legal › License_, include `Portions licensed under the Apache License v2.0.`
 
-
----
+______________________________________________________________________
 
 ## Character map
 
 <div style="font-family: 'Zoto Sans Inscriptional Parthian'; font-size: 2em;">
 𐭀 𐭁 𐭂 𐭃 𐭄 𐭅 𐭆 𐭇 𐭈 𐭉 𐭊 𐭋 𐭌 𐭍 𐭎 𐭏 𐭐 𐭑 𐭒 𐭓 𐭔 𐭕
 </div>
-

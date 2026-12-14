@@ -4,9 +4,9 @@ copyright: No Rights Reserved.
 license: CC-0
 description: Neo-grotesque sanserif font family with a weight axis, upright version
 categories:
-- Variable
-- Sans
+  - Variable
+  - Sans
 scripts:
-- Latin
+  - Latin
 sample_text: WORLD ĖÈØŎXĴ discover nękćzęĥ oșőűng
 download_large: false

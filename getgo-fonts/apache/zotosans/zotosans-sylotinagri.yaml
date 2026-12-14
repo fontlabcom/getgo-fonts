@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Syloti Nagri script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Syloti Nagri
+  - Syloti Nagri
 sample_text: ꠅꠏꠙꠒꠍꠡ ꠠꠑꠢꠘꠉꠇ ꠔꠚꠓꠐꠈꠕ ꠖꠌꠀꠁꠊꠎ ꠛꠄꠃꠝꠗꠟ
 download_large: false

@@ -12,15 +12,13 @@ title: "GG Veni"
 <p spellcheck="false">VESTIRO ÂÌDÓŸM quantas ùämõœl elegant</p>
 </div>
 
-[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/cc0/veni/veni.vfj){: .md-button .md-button--primary target="_blank" }
+[Download FontLab VFJ](https://cdn.jsdelivr.net/gh/fontlabcom/getgo-fonts/getgo-fonts/cc0/veni/veni.vfj){: .md-button .md-button--primary target="\_blank" }
 
-license: CC-0 \| Renaissance serif font \| glyphs: 199 \| scripts: Latin
+license: CC-0 | Renaissance serif font | glyphs: 199 | scripts: Latin
 
----
-
+______________________________________________________________________
 
 [![GG Veni](illustrations/veni.png)](illustrations/veni.png){: .fancybox data-caption='GG Veni' data-fancybox='getgo'}
-
 
 ## GG Veni
 
@@ -40,13 +38,10 @@ The person who associated a work with this deed has dedicated the work to the pu
 
 You may create your own fonts based on this font, and you may incorporate portions of this font into your own font. You may publish your own font under any license, including a commercial license, without any limitations.
 
-
-
----
+______________________________________________________________________
 
 ## Character map
 
 <div style="font-family: 'GG Veni'; font-size: 2em;">
 ! " $ % & ' ( ) * + , - . / : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ~ ¡ £ ¥ ¨ « ´ ¸ » ¿ À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ñ Ò Ó Ô Õ Ö Ø Ù Ú Û Ü Ý ß à á â ã ä å æ ç è é ê ë ì í î ï ñ ò ó ô õ ö ø ù ú û ü ý ÿ ı Ĳ ĳ Œ œ Ŵ ŵ Ŷ ŷ Ÿ ˆ ˚ ˜ Ẁ ẁ Ẃ ẃ Ẅ ẅ Ỳ ỳ – — ‘ ’ “ ” „ … ‹ › € ﬁ ﬂ
 </div>
-

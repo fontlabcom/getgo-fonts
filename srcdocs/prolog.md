@@ -46,4 +46,3 @@ You may create your own fonts based on this font, and you may incorporate portio
 - in _Font Info › Legal › Copyright_, include `Portions Copyright (put the year and the original copyright owner here).`
 - in _Font Info › Legal › License_, put `Licensed under the SIL Open Font License, Version 1.1.`
 - see [the license](https://scripts.sil.org/OFL) for more details
-

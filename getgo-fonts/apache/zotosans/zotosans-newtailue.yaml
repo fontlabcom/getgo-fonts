@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the New Tai Lue script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- New Tai Lue
+  - New Tai Lue
 sample_text: ᦝᧀᧄᦈᦒᦕ ᧂᦁᧃᦱᦆᧉ ᦙᦗᦉᦵᦡᦇ ᦄᦞᦰᦴᦪᦎ ᧅᦑᦸᦌᦏᦘ
 download_large: false

@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Tai Tham script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Tai Tham
+  - Tai Tham
 sample_text: ᨻᩈᨾᩁᨫᩓ ᨿᩃᩊᨯᩒᨹ ᨤᩏᨭᩀᨳᨢ ᨡᨧᨲᨺᨵᩌ ᨸᩎᨩᨶᩅᨨ
 download_large: false

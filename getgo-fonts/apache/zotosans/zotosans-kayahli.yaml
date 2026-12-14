@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Kayah Li script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Kayah Li
+  - Kayah Li
 sample_text: ꤢꤜꤊꤍꤠꤝ ꤒꤥꤟꤖꤐꤛ ꤋꤡꤌꤑꤞꤔ ꤚꤙꤎꤕꤏꤤ ꤘꤣꤓꤗ
 download_large: false

@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Samaritan script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Samaritan
+  - Samaritan
 sample_text: ࠎࠑࠃࠔࠕࠁ ࠚࠇࠐࠤࠆࠓ ࠄࠌࠍࠅࠋࠂ ࠏࠈࠉࠒࠨࠀ ࠊ
 download_large: false

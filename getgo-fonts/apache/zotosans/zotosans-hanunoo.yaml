@@ -4,9 +4,9 @@ copyright: Copyright 2013 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Hanunoo script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Hanunoo
+  - Hanunoo
 sample_text: ᜣᜢᜬᜮᜡᜥ ᜦᜩᜱᜫᜤᜰ ᜠᜪᜨᜧᜯᜭ
 download_large: false

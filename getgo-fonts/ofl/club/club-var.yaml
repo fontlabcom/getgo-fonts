@@ -4,10 +4,10 @@ copyright: 'Copyright (c) 2012, Eduardo Tunni (http://www.tipo.net.ar), with Res
 license: OFL
 description: Variable font with 12 axes in college block style
 categories:
-- Variable
-- Slab
+  - Variable
+  - Slab
 scripts:
-- Latin
-- Greek
+  - Latin
+  - Greek
 sample_text: CLUB ŞẎLOP sports ħěbmṍģ ḝæŧlāť
 download_large: false

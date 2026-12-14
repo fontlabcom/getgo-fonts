@@ -1,4 +1,3 @@
-
 ## GG Cafe
 
 GG Cafe is a signpainter-style flat brush script font, a mix between connecting and non-connecting letterforms. The design nods to classic 1930s typefaces like Gillies Gothic & Kaufmann.

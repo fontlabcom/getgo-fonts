@@ -1,4 +1,3 @@
-
 ## GG Rafi Italic OFL
 
 GG Rafi Italic OFL is the italic companion to GG Rafi OFL, a legible sanserif design suitable for user interfaces and signage in the Latin, Cyrillic and Greek scripts. It is variable in weight.

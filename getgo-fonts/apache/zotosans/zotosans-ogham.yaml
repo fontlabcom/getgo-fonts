@@ -4,9 +4,9 @@ copyright: Copyright 2012 Google Inc. All Rights Reserved.
 license: Apache
 description: Reference sans font for the Ogham script
 categories:
-- Reference
-- Sans
+  - Reference
+  - Sans
 scripts:
-- Ogham
+  - Ogham
 sample_text: ᚔᚚᚍᚋᚈᚐ ᚉᚏᚕᚅᚆᚂ ᚖᚑᚎᚗᚘᚊ ᚁᚇᚓᚄᚌᚒ ᚙᚃ
 download_large: false

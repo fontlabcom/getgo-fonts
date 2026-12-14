@@ -1,18 +1,14 @@
-
 ## Zoto Sans Mongolian
 
 Zoto Sans Mongolian is a design for the Mongolian script.
 
 It contains 1511 glyphs and 5 OpenType features, and supports 200 characters from the Unicode blocks: Mongolian, CJK Compatibility Forms, General Punctuation, Basic Latin.
 
-
 ### Supported writing systems
-
 
 #### Mongolian
 
 Mongolian (ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ) is a Central Asian alphabet, written left-to-right in vertical columns or rotated horizontal lines. Used for the Mongolian language in Mongolia and Inner Mongolia (2 million speakers). Also used for Daur, Xibe and Manchu in China, for Southern Altai and Kalmyk-Oirat in Russia, and for Buriat in Mongolia. Derived in the 13th century from Old Uyghur, related to Galik, Todo, Manchu and Sibe. Has 8 vowel and 27 consonant letters. Needs software support for complex text layout (shaping). Read more on [ScriptSource](https://scriptsource.org/scr/Mong), [Wikipedia](https://en.wikipedia.org/wiki/ISO_15924:Mong), [Unicode](https://www.unicode.org/versions/Unicode13.0.0/ch13.pdf#G27803), [Wiktionary](https://en.wiktionary.org/wiki/Category:Uyghurjin_script).
-
 
 ### License
 

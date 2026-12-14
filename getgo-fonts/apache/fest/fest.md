@@ -1,4 +1,3 @@
-
 ## GG Fest
 
 GG Fest is a festive slab serif font inspired by 1950s hand lettering. It supports the Latin script.
